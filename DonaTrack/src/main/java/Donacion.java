@@ -1,3 +1,4 @@
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -44,8 +45,8 @@ public class Donacion {
     }
   }
 
-  public void setEstado(Deposito deposito) {  //GENERA PROBLEMAS EL SETTER
-    this.estadoDonacion = estadoDonacion;
+  public void setEstado(EstadoDeLaDonacion estado) {  //GENERA PROBLEMAS EL SETTER
+    this.estado = estado;
   }
   //---------------------------------DonacionService----------------------------------
 
